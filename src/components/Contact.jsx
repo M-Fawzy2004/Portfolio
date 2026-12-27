@@ -215,7 +215,7 @@ export default function Contact() {
             <span>&copy; {new Date().getFullYear()} Mohamed Fawzy • Mobile Engineer & Flutter Developer</span>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center justify-center gap-2">
             {[
               { label: 'WhatsApp', href: 'https://wa.me/201068805663', icon: WhatsAppIcon },
               { label: 'LinkedIn', href: 'https://www.linkedin.com/in/mohamed-fawzy-02388729b/', icon: LinkedInIcon },
@@ -235,6 +235,12 @@ export default function Contact() {
                 </a>
               );
             })}
+            <img
+              src="https://hits.sh/mofawzy-portfolio.vercel.app.svg?label=visitors&color=14b8a6&style=flat-square"
+              alt="visitors"
+              height="20"
+              className="h-5 opacity-60 ml-1"
+            />
           </div>
         </footer>
 
