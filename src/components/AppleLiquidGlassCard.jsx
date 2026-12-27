@@ -216,7 +216,7 @@ export default function AppleLiquidGlassCard() {
 
             {/* Badges */}
             <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
-              {['Clean Arch', 'BLoC/Cubit', 'App Store Live', 'Google Play Live', 'Impeller 60 FPS'].map((badge) => (
+              {['Clean Arch', 'BLoC/Cubit', 'App Store Live', 'Google Play Live', 'Impeller'].map((badge) => (
                 <span
                   key={badge}
                   className="px-2 py-0.5 rounded-md text-[10px] font-mono bg-white/[0.03] border border-white/[0.08] text-slate-300"

@@ -663,7 +663,7 @@ export default function Projects() {
                   href="#education"
                   className="btn-secondary-action flex-1 text-xs py-1.5 text-center justify-center"
                 >
-                  <span>Tanta University Capstone Distinction</span>
+                  <span>Graduation project: Excellent (A+)</span>
                 </a>
               </div>
             </div>
