@@ -182,14 +182,14 @@ export default function CommandPalette() {
     // Quick Executive Actions
     {
       id: 'act-resume',
-      title: 'Download Resume / CV (PDF)',
+      title: 'View & Download Resume / CV (PDF)',
       category: 'Quick Actions',
       badge: 'PDF',
       icon: FileText,
-      keywords: 'resume cv curriculum vitae pdf download mohamed fawzy flutter',
+      keywords: 'resume cv curriculum vitae pdf view download mohamed fawzy flutter',
       action: () => {
         setIsOpen(false);
-        window.open('/cv/Mohamed_Fawzy_Flutter_CV.pdf', '_blank');
+        window.dispatchEvent(new CustomEvent('open-resume-modal'));
       }
     },
     {

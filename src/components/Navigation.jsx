@@ -175,16 +175,15 @@ export default function Navigation() {
               <Command size={14} className="text-sky-400" />
             </button>
 
-            <a
-              href="/cv/Mohamed_Fawzy_Flutter_CV.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hidden lg:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-medium text-[var(--text-secondary)] hover:text-white bg-[var(--bg-secondary)] border border-[var(--border-default)] hover:border-sky-500/40 transition-colors text-decoration-none"
-              title="Download Mohamed Fawzy Resume"
+            <button
+              type="button"
+              onClick={() => window.dispatchEvent(new CustomEvent('open-resume-modal'))}
+              className="hidden lg:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-medium text-[var(--text-secondary)] hover:text-white bg-[var(--bg-secondary)] border border-[var(--border-default)] hover:border-sky-500/40 transition-colors cursor-pointer"
+              title="View & Download Mohamed Fawzy Resume"
             >
               <FileText size={12} className="text-sky-400" />
               <span>Resume</span>
-            </a>
+            </button>
 
             <a
               href="https://wa.me/201068805663"
@@ -265,15 +264,17 @@ export default function Navigation() {
               })}
 
               <div className="pt-2 mt-2 border-t border-[var(--border-subtle)] flex items-center gap-2">
-                <a
-                  href="/cv/Mohamed_Fawzy_Flutter_CV.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex-1 flex items-center justify-center gap-1.5 py-2 rounded-lg text-xs font-semibold bg-[var(--bg-secondary)] border border-[var(--border-default)] text-[var(--text-primary)] text-decoration-none"
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMobileOpen(false);
+                    window.dispatchEvent(new CustomEvent('open-resume-modal'));
+                  }}
+                  className="flex-1 flex items-center justify-center gap-1.5 py-2 rounded-lg text-xs font-semibold bg-[var(--bg-secondary)] border border-[var(--border-default)] text-[var(--text-primary)] cursor-pointer"
                 >
                   <FileText size={13} className="text-sky-400" />
                   <span>Resume (PDF)</span>
-                </a>
+                </button>
 
                 <a
                   href="https://wa.me/201068805663"

@@ -9,7 +9,6 @@ import AppleLiquidGlassCard from "./AppleLiquidGlassCard";
 import {
   GitHubIcon,
   LinkedInIcon,
-  TikTokIcon,
   WhatsAppIcon
 } from "./TechIcons";
 
@@ -33,7 +32,6 @@ const socialLinks = [
   { label: "WhatsApp", href: "https://wa.me/201068805663", icon: WhatsAppIcon },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/mohamed-fawzy-02388729b/", icon: LinkedInIcon },
   { label: "GitHub", href: "https://github.com/M-Fawzy2004", icon: GitHubIcon },
-  { label: "TikTok", href: "https://www.tiktok.com/@mo7amedfawzy6", icon: TikTokIcon },
 ];
 
 export default function Hero() {
@@ -120,15 +118,14 @@ export default function Hero() {
                 <ArrowRight size={14} />
               </a>
 
-              <a
-                href="/cv/Mohamed_Fawzy_Flutter_CV.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-secondary-action"
+              <button
+                type="button"
+                onClick={() => window.dispatchEvent(new CustomEvent('open-resume-modal'))}
+                className="btn-secondary-action cursor-pointer"
               >
                 <FileText size={14} className="text-sky-400" />
-                <span>Download Resume (PDF)</span>
-              </a>
+                <span>View & Download Resume</span>
+              </button>
             </div>
 
             {/* Social Channels & Geo Info */}
@@ -156,7 +153,7 @@ export default function Hero() {
 
               <div className="ml-auto hidden sm:flex items-center gap-2 text-xs text-[var(--text-muted)] font-mono">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-                <span>Cairo, Egypt (GMT+2)</span>
+                <span>El-Mahalla El-Kubra, Gharbia, Egypt • Open to Relocate (GCC & Global)</span>
               </div>
             </div>
           </div>

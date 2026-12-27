@@ -75,7 +75,7 @@ export default function Education() {
                 </span>
                 <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-xs font-mono font-bold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
                   <Award size={13} />
-                  <span>Graduated with Distinction</span>
+                  <span>Very Good (Grade B-)</span>
                 </span>
               </div>
 
@@ -113,7 +113,7 @@ export default function Education() {
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5 mb-5 pt-4 border-t border-[var(--border-subtle)]">
                 <div className="p-3 rounded-xl bg-[var(--bg-secondary)] border border-[var(--border-subtle)] text-center">
                   <div className="text-lg sm:text-xl font-extrabold text-amber-400 font-mono">
-                    3.3 / 4.0
+                    2.9 / 4.0
                   </div>
                   <div className="text-[10px] uppercase font-mono font-bold text-[var(--text-muted)] mt-0.5">
                     Cumulative GPA
@@ -122,7 +122,7 @@ export default function Education() {
 
                 <div className="p-3 rounded-xl bg-[var(--bg-secondary)] border border-[var(--border-subtle)] text-center">
                   <div className="text-lg sm:text-xl font-extrabold text-emerald-400 font-mono">
-                    Distinction
+                    Very Good (B-)
                   </div>
                   <div className="text-[10px] uppercase font-mono font-bold text-[var(--text-muted)] mt-0.5">
                     Academic Standing

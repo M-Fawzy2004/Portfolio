@@ -77,7 +77,7 @@ export default function AboutMe() {
                     Mohamed Fawzy
                   </h3>
                   <span className="text-xs text-sky-400 font-mono">
-                    B.Sc. in Information Systems • Tanta University (GPA 3.3 • Distinction)
+                    B.Sc. in Information Systems • Tanta University (GPA 2.9 • Very Good / B-)
                   </span>
                 </div>
               </div>

@@ -14,6 +14,7 @@ import ScrollToTop from './components/ScrollToTop'
 import CommandPalette from './components/CommandPalette'
 import CardTiltEffect from './components/CardTiltEffect'
 import InitialLoader from './components/InitialLoader'
+import ResumeModal from './components/ResumeModal'
 import { ThemeContext } from './context/ThemeContext'
 
 function ScrollProgressBar() {
@@ -121,6 +122,7 @@ export default function App() {
       {loading && <InitialLoader onComplete={() => setLoading(false)} />}
       <ScrollProgressBar />
       <CommandPalette />
+      <ResumeModal />
       <CardTiltEffect />
       <div className="min-h-screen relative selection:bg-sky-500/20 selection:text-sky-300">
         <BackgroundEasterEggs />

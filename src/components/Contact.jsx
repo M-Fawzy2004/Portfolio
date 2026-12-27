@@ -5,13 +5,13 @@ import {
   Check, 
   ArrowUpRight, 
   Clock, 
-  MapPin
+  MapPin,
+  Globe
 } from 'lucide-react';
 import { 
   WhatsAppIcon, 
   LinkedInIcon, 
   GitHubIcon, 
-  TikTokIcon, 
   TelegramIcon 
 } from './TechIcons';
 
@@ -111,7 +111,7 @@ export default function Contact() {
               </h2>
 
               <p className="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed mb-6 max-w-xl">
-                Available for full-time engineering roles, freelance contracts, and mobile architecture consulting. Whether building an app from scratch or scaling an existing production codebase, let's connect.
+                Available for full-time engineering roles, freelance contracts, and mobile architecture consulting. Open to relocating anywhere—across Egypt or internationally, especially Gulf (GCC) countries—as well as remote work.
               </p>
 
               {/* Action Buttons */}
@@ -144,16 +144,21 @@ export default function Contact() {
                 </button>
               </div>
 
-              {/* Cairo Local Time */}
+              {/* Local Time & Relocation Availability */}
               <div className="mt-7 pt-4 border-t border-[var(--border-subtle)] flex flex-wrap items-center gap-3 text-xs font-mono text-[var(--text-muted)]">
                 <div className="flex items-center gap-1.5">
                   <MapPin size={13} className="text-emerald-400" />
-                  <span>Cairo, Egypt (GMT+2)</span>
+                  <span>El-Mahalla El-Kubra, Gharbia, Egypt (GMT+2)</span>
                 </div>
                 <span>•</span>
                 <div className="flex items-center gap-1.5">
                   <Clock size={13} className="text-sky-400" />
                   <span>Local Time: {cairoTime || 'Loading...'}</span>
+                </div>
+                <span>•</span>
+                <div className="flex items-center gap-1.5 text-emerald-400">
+                  <Globe size={13} />
+                  <span>Relocation Ready: Anywhere & Gulf (GCC)</span>
                 </div>
               </div>
             </div>
@@ -215,7 +220,6 @@ export default function Contact() {
               { label: 'WhatsApp', href: 'https://wa.me/201068805663', icon: WhatsAppIcon },
               { label: 'LinkedIn', href: 'https://www.linkedin.com/in/mohamed-fawzy-02388729b/', icon: LinkedInIcon },
               { label: 'GitHub', href: 'https://github.com/M-Fawzy2004', icon: GitHubIcon },
-              { label: 'TikTok', href: 'https://www.tiktok.com/@mo7amedfawzy6', icon: TikTokIcon },
             ].map((s) => {
               const Icon = s.icon;
               return (
