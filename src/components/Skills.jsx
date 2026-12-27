@@ -38,7 +38,7 @@ const categories = [
 
 const skillsList = [
   // Mobile Core
-  { name: 'Flutter', category: 'mobile', icon: FlutterIcon, level: '2 Yrs Production', note: 'Cross-platform iOS & Android, 60 FPS fluid Impeller rendering' },
+  { name: 'Flutter', category: 'mobile', icon: FlutterIcon, level: '1+ Year', note: 'Cross-platform iOS & Android with Impeller rendering' },
   { name: 'Dart', category: 'mobile', icon: DartIcon, level: 'Advanced', note: 'Async programming, streams, null-safety, and Dart Isolates' },
   { name: 'Android Native', category: 'mobile', icon: AndroidIcon, level: 'Native Integration', note: 'Manifest, permissions, AppWidgets & release signing' },
   { name: 'iOS / Cupertino', category: 'mobile', icon: AppleIcon, level: 'Apple HIG Standard', note: 'Cupertino design, WidgetKit, TestFlight & App Store releases' },

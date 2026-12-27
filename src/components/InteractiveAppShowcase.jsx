@@ -52,7 +52,7 @@ const showcaseApps = [
       '4K Quranic video/reel generator with FFmpeg & Canvas graphics with audio sync',
       'Zero API dependency offline astronomical prayer calculations & celestial sky',
       'Cross-platform home screen widgets using Android AppWidgets & iOS WidgetKit',
-      'Optimized release builds by 67% using R8 shrinking, ProGuard & Dart Isolates'
+      'Optimized release builds using R8 shrinking, ProGuard & Dart Isolates'
     ],
   },
   {

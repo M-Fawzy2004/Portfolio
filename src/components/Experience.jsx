@@ -4,78 +4,22 @@ import {
   Activity,
   Layers,
   ShieldCheck,
-  Smartphone,
-  Cpu,
-  Moon,
-  GraduationCap
+  Smartphone
 } from 'lucide-react';
 import { FlutterIcon, GooglePlayIcon, AppleIcon } from './TechIcons';
 
 const experiences = [
   {
-    id: 'sakina',
-    role: 'Lead Flutter Mobile Architect',
-    company: 'Sakina Platform',
-    platform: 'Luxury Islamic Mobile Platform & 4K Reel Studio',
-    type: 'Commercial • Production',
-    period: '2026 - Present',
-    status: 'Current Flagship • Live on App Store & Google Play',
-    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.sakina.islamic',
-    appStoreUrl: 'https://apps.apple.com/us/app/id6831748362',
-    isCurrent: true,
-    summary: 'Architected and published a production-grade luxury mobile platform from concept to app store release. Strictly engineered with Clean Architecture and BLoC/Cubit state management, featuring client-side 4K video reel generation, mathematical astronomical algorithms, and cross-platform native home screen widgets.',
-    impacts: [
-      {
-        title: '4K Quranic Reel & Video Studio',
-        desc: 'Engineered an in-app 4K video reel generator using FFmpeg and custom Canvas graphics, enabling users to render and export synchronized audio-visual reels directly on device for social media without backend rendering costs.',
-        tag: 'FFmpeg & Canvas 4K',
-        icon: Sparkles,
-      },
-      {
-        title: 'Offline Astronomical Prayer Engine',
-        desc: 'Designed an offline-first astronomical calculation engine and dynamic celestial sky header that computes solar/lunar phases mathematically using GPS coordinates with zero external API dependencies.',
-        tag: 'Mathematical Astronomy',
-        icon: Moon,
-      },
-      {
-        title: 'Private Biometric Gratitude Vault',
-        desc: 'Integrated local biometric authentication (Face ID / Fingerprint) paired with AES encryption for a confidential spiritual journal and gratitude vault, ensuring total user privacy.',
-        tag: 'AES Encryption & Biometrics',
-        icon: ShieldCheck,
-      },
-      {
-        title: 'Native iOS & Android Home Widgets',
-        desc: 'Built native home screen widgets using Apple WidgetKit (Swift) and Android AppWidgets (Kotlin) synchronized through the home_widget plugin for glanceable prayer schedules.',
-        tag: 'iOS WidgetKit & Android',
-        icon: Smartphone,
-      },
-    ],
-    tech: [
-      'Flutter',
-      'Dart',
-      'Clean Architecture',
-      'BLoC / Cubit',
-      'FFmpeg Mobile',
-      'Canvas Graphics',
-      'iOS WidgetKit (Swift)',
-      'Android AppWidgets (Kotlin)',
-      'Dart Isolates',
-      'AES Encryption',
-      'Google Play Console',
-      'App Store Connect'
-    ],
-  },
-  {
     id: 'docmate',
     role: 'Flutter Mobile Developer',
     company: 'DocMate Healthcare',
     platform: 'Commercial Healthcare Platform & Real-Time Clinic Queue Engine',
-    type: 'Commercial • Production',
-    period: 'Aug 2026 - Present',
-    status: 'Active Production • Live on App Store & Google Play',
+    type: 'Freelance • Completed',
+    period: 'Aug – Oct 2026',
+    status: 'Live on App Store & Google Play',
     playStoreUrl: 'https://play.google.com/store/apps/details?id=com.curacare.app',
     appStoreUrl: 'https://apps.apple.com/us/app/docmate-clinic-appointments/id6819001621',
-    isCurrent: true,
+    isCurrent: false,
     summary: 'Developed and shipped DocMate, a commercial healthcare application connecting patients with clinics and medical specialists, backed by custom Supabase RPC concurrency guards and an administrative React web dashboard.',
     impacts: [
       {
@@ -117,57 +61,6 @@ const experiences = [
     ],
   },
   {
-    id: 'academia-ai',
-    role: 'Lead Flutter Developer & AI Integrator',
-    company: 'Academia AI',
-    platform: 'Google Gemini 1.5 Multi-Modal Study Companion • 25+ Screens',
-    type: 'Commercial • Production',
-    period: '2026',
-    status: 'Flagship Production • Live on App Store & Google Play',
-    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.mohamed.academiaai',
-    appStoreUrl: 'https://apps.apple.com/us/app/academia-ai-all-in-one-study/id6815206996',
-    isCurrent: false,
-    summary: 'Architected and published Academia AI, a comprehensive production educational platform featuring 25+ screens, automated personalized study plan generation via Google Gemini 1.5, PDF document summarization, and dynamic quizzing.',
-    impacts: [
-      {
-        title: 'Google Gemini 1.5 Multi-Modal AI Engine',
-        desc: 'Architected end-to-end multi-modal AI workflows: in-app PDF document understanding, automated lecture summarization, and dynamic multiple-choice quiz generation from raw study notes.',
-        tag: 'Gemini AI Integration',
-        icon: Sparkles,
-      },
-      {
-        title: '25+ Production Screens Clean Architecture',
-        desc: 'Engineered an expansive 25+ screen application with strict separation between Presentation, Domain Use Cases, and Data repositories, ensuring zero state leaks and 100% unit-testable business logic.',
-        tag: 'Clean Arch & BLoC',
-        icon: Layers,
-      },
-      {
-        title: 'Offline Caching & Data Synchronization',
-        desc: 'Designed local database caching with SQLite and automated cloud synchronization via Supabase, ensuring uninterrupted student study sessions during network dropouts.',
-        tag: 'SQLite & Supabase Sync',
-        icon: Cpu,
-      },
-      {
-        title: 'Bilingual RTL/LTR Localization',
-        desc: 'Built dynamic runtime language switching (Arabic RTL & English LTR) with tailored typography, responsive layouts, and Cupertino/Material adaptive styling.',
-        tag: 'Arabic & English Localization',
-        icon: GraduationCap,
-      },
-    ],
-    tech: [
-      'Flutter',
-      'Dart',
-      'Google Gemini 1.5 AI',
-      'Clean Architecture',
-      'BLoC / Cubit',
-      'Supabase',
-      'SQLite Cache',
-      'Dio',
-      'Google Play Console',
-      'App Store Connect'
-    ],
-  },
-  {
     id: 'tradebox',
     role: 'Flutter Developer',
     company: 'TRADE BOX',
@@ -192,8 +85,8 @@ const experiences = [
       },
       {
         title: 'Real-Time Price Tickers',
-        desc: 'Integrated live WebSocket price feeds with throttled widget rebuilds to maintain fluid 60 FPS performance without frame drops.',
-        tag: '60 FPS WebSocket',
+        desc: 'Integrated live WebSocket price feeds with throttled widget rebuilds to keep list updates responsive without frame drops.',
+        tag: 'Throttled WebSocket',
         icon: Activity,
       },
       {

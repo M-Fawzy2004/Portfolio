@@ -468,7 +468,7 @@ export default function SakinaShowcase() {
                   </div>
 
                   <span className="text-[11px] font-mono text-emerald-400 font-semibold bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20">
-                    67% Optimized Release Build
+                    R8 & ProGuard Optimized
                   </span>
                 </div>
 
@@ -683,7 +683,7 @@ export default function SakinaShowcase() {
                         </div>
                         <div className="flex items-center gap-2">
                           <CheckCircle2 size={14} className="text-emerald-400" />
-                          <span>Release build size reduced by 67% using R8 & Dart Isolates</span>
+                          <span>Release build size optimized using R8 & Dart Isolates</span>
                         </div>
                       </div>
                     </div>

@@ -22,7 +22,7 @@ const projects = [
       "4K video & audio reel engine rendering high-resolution reels on-device with zero cloud compute cost.",
       "Pure mathematical astronomical algorithms computing prayer times and celestial sky phases offline.",
       "Local biometric gratitude vault secured with local AES encryption and hardware biometrics.",
-      "Optimized release builds by 67% using R8 shrinking, ProGuard keep rules, and WebP asset quantization.",
+      "Optimized release builds using R8 shrinking, ProGuard keep rules, and WebP asset quantization.",
     ],
     techStack: [
       "Flutter",

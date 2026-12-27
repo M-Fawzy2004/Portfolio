@@ -13,10 +13,10 @@ import {
 } from "./TechIcons";
 
 const dynamicHighlights = [
-  "Senior Flutter Mobile Engineer • 3 Production Apps on App Store & Google Play",
+  "Junior Flutter Developer • 3 Production Apps on App Store & Google Play",
   "Shipped Sakina, DocMate & Academia AI to Apple App Store & Google Play",
   "Architected 4K Video Reel Engine, Mathematical Astronomy & Native Widgets",
-  "Clean Architecture, BLoC / Cubit Predictable State Machines & 60 FPS",
+  "Clean Architecture, BLoC / Cubit Predictable State Machines",
   "Commercial Healthcare & Multi-Modal Gemini 1.5 AI Architectures",
   "Offline-First SQLite Caching, Supabase PostgreSQL & Mapbox GPS",
 ];
@@ -25,7 +25,7 @@ const quickMetrics = [
   { value: "3 Apps", label: "App Store & Google Play", highlight: true },
   { value: "25+ Screens", label: "Shipped in Single App" },
   { value: "Clean Arch", label: "BLoC / Cubit Standard" },
-  { value: "60 FPS", label: "Zero-Jank Fluid UI" },
+  { value: "Impeller", label: "Fluid Native UI" },
 ];
 
 const socialLinks = [
@@ -95,7 +95,7 @@ export default function Hero() {
             {/* Rotating Highlights Terminal Box */}
             <div className="w-full h-11 flex items-center mb-7 px-3.5 rounded-lg bg-[var(--bg-secondary)] border border-[var(--border-default)]">
               <Terminal size={14} className="text-cyan-accent mr-2.5 flex-shrink-0" />
-              <div className="relative flex-1 overflow-hidden h-6 flex items-center">
+              <div className="relative flex-1 min-w-0 overflow-hidden h-6 flex items-center">
                 <AnimatePresence mode="wait">
                   <motion.span
                     key={highlightIdx}
@@ -103,7 +103,7 @@ export default function Hero() {
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, y: -8 }}
                     transition={{ duration: 0.25 }}
-                    className="text-xs sm:text-sm font-mono text-[var(--text-body)] truncate"
+                    className="text-xs sm:text-sm font-mono text-[var(--text-body)] whitespace-nowrap truncate block w-full"
                   >
                     {dynamicHighlights[highlightIdx]}
                   </motion.span>

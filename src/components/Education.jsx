@@ -202,7 +202,7 @@ export default function Education() {
             {/* Link to project in portfolio */}
             <div className="pt-4 border-t border-[var(--border-subtle)] flex items-center justify-between">
               <span className="text-[11px] font-mono text-[var(--text-muted)]">
-                Completed with Academic Distinction
+                Graduation project: A+
               </span>
               <a
                 href="#projects"

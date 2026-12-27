@@ -166,7 +166,7 @@ export default function AppleLiquidGlassCard() {
           <div className="relative rounded-2xl overflow-hidden aspect-[4/4.7] bg-black border border-white/10 mb-3 group">
             <img
               src={myAvatar}
-              alt="Mohamed Fawzy - Senior Flutter Mobile Engineer"
+              alt="Mohamed Fawzy - Junior Flutter Developer"
               fetchPriority="high"
               decoding="async"
               className="w-full h-full object-cover object-top filter brightness-95 group-hover:brightness-105 transition-all duration-300"
@@ -182,15 +182,15 @@ export default function AppleLiquidGlassCard() {
             />
 
             {/* Bottom Glass Tag Strip */}
-            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 via-black/60 to-transparent p-3.5 pt-10 flex flex-col justify-end text-left">
-              <div className="flex items-center justify-between gap-2">
-                <div>
-                  <div className="text-sm font-bold text-white tracking-tight flex items-center gap-1.5">
+            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 via-black/65 to-transparent px-4 py-4 pt-12 flex flex-col justify-end text-left">
+              <div className="flex items-end justify-between gap-2.5">
+                <div className="min-w-0">
+                  <div className="text-sm font-bold text-white tracking-tight leading-snug mb-0.5 flex items-center gap-1.5">
                     <span>Mohamed Fawzy</span>
-                    <Sparkles size={12} className="text-sky-400" />
+                    <Sparkles size={12} className="text-sky-400 flex-shrink-0" />
                   </div>
-                  <div className="text-xs text-sky-400 font-medium font-mono">
-                    Senior Flutter Mobile Engineer
+                  <div className="text-xs text-sky-400 font-medium font-mono leading-tight">
+                    Junior Flutter Developer
                   </div>
                 </div>
 

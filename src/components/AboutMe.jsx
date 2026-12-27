@@ -13,7 +13,7 @@ const metrics = [
   { label: 'Commercial Experience', value: '+1 Year', sub: 'Production Flutter Apps' },
   { label: 'Published Stores', value: '2 Stores', sub: 'Apple App Store & Play Store' },
   { label: 'Largest Codebase', value: '25+ Screens', sub: 'Academia AI Platform' },
-  { label: 'UI Frame Rate', value: '60 FPS', sub: 'Zero Jank Optimization' },
+  { label: 'Architecture', value: 'Clean Arch', sub: 'BLoC & Domain Isolation' },
 ];
 
 const engineeringPillars = [
